@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./src/output.css">
+  <script src="./app.js" defer></script>
+  <title>Pricing table</title>
+</head>
+<body>
+    <div class="main-container kanit-regular min-w-[412px]">
+      <div class="container-header w-full h-[200px] bg-[url('/resources/bg-pattern.png')] flex flex-col justify-center items-center"> 
+        <p class="title text-[32px] text-[#121826] text-center">Pricing & Plans</p>
+        <p class="description text-[16px] text-[#4D5562] text-center px-3">Discover the plan that unlocks the transformative power of digital art and join our vibrant community today.</p>
+      </div>
+      <div class="container-body w-full border border-[#E5E7EB]">
+        <div class="tabels-container p-5 grid grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-5">
+          <div class="row-name-table w-full h-[400px] bg-[#F8FAFC] mt-[160px] text-[#121826] flex flex-col kanit-medium rounded-l-xl divide-y-[1px] divide-[#4D556233]">
+              <span class="truncate">Website number</span>
+              <span>Server storage</span>
+              <span>Database</span>
+              <span>Unmetered Bandwidth</span>
+              <span>SSD Disk</span>
+              <span>VCPUS Fontworld</span>
+              <span class="truncate">Worldpress install</span>
+              <span>Server speed</span>
+          </div>
+          <div id="table-free" class="free-table tabel-column  rounded-xl overflow-hidden hidden  xl:block">
+            <div class="free-header-section pt-3 h-[160px] flex flex-col items-center dark:bg-[#121826]">
+              <p class="free-title text-[#263FA9] inline-block px-2 rounded-xl kanit-medium dark:text-white dark:bg-[#263FA9] dark:font-light">Free</p>
+              <p class="free-cost text-[42px] dark:text-white lg:text-[64px]">$0</p>
+              <p class="free-period kanit-light text-[#4D5562]hi dark:text-[#E5E7EB] font-light">Per month</p>
+            </div> 
+            <div class="row-details h-[400px] flex flex-col divide-y-[1px] divide-[#4D556233] dark:divide-[#4D556233] text-center dark:bg-[#121826] dark:text-white dark:font-extralight">
+              <span>01</span>
+              <span>100 GB</span>
+              <span>Unlimited</span>
+              <span id="minus">-</span>
+              <span id="minus">-</span>
+              <span id="minus">-</span>
+              <span id="minus">-</span>
+              <span id="minus">-</span>
+            </div>
+            <div class="free-footer-section text-center text-[#263FA9] dark:bg-[#7C4F1E] h-[60px] flex justify-center items-center dark:text-white">
+                <span class="flex justify-center items-center gap-2 cursor-pointer">Get Started<i class="h-[20px] w-[20px] bg-center bg-no-repeat bg-[url('/resources/down-arrow-1.svg')] dark:bg-[url('/resources/down-arrow.svg')] inline-block"></i></span>
+            </div>
+          </div>
+          <div id="table-team" class="team-table tabel-column rounded-xl overflow-hidden hidden lg:inline-block">
+            <div class="team-header-section pt-3 h-[160px] flex flex-col items-center dark:bg-[#121826] transition-colors">
+              <p class="team-title text-[#263FA9] inline-block px-2 rounded-xl kanit-medium dark:text-white dark:bg-[#263FA9] dark:font-light">Team</p>
+              <p class="team-cost text-[42px] dark:text-white lg:text-[64px]">$59</p>
+              <p class="team-period kanit-light text-[#4D5562]hi dark:text-[#E5E7EB] font-light">Per month</p>
+            </div> 
+            <div class="row-details h-[400px] flex flex-col divide-y-[1px] divide-[#4D556233] dark:divide-[#4D556233] text-center dark:bg-[#121826] transition-colors dark:text-white dark:font-extralight">
+              <span>10</span>
+              <span>500 GB</span>
+              <span>15</span>
+              <span id="tick"></span>
+              <span id="minus">-</span>
+              <span id="minus">-</span>
+              <span id="minus">-</span>
+              <span id="minus">-</span>
+            </div>
+            <div class="team-footer-section text-center text-[#263FA9] dark:bg-[#7C4F1E] h-[60px] flex justify-center items-center dark:text-white">
+                <span class="flex justify-center items-center gap-2 cursor-pointer">Get Started<i class="h-[20px] w-[20px] bg-center bg-no-repeat bg-[url('/resources/down-arrow-1.svg')] dark:bg-[url('/resources/down-arrow.svg')] inline-block"></i></span>
+            </div>
+          </div>
+          <div id="table-popular" class="popular-table tabel-column rounded-xl overflow-hidden">
+            <div class="popular-header-section pt-3 h-[160px] flex flex-col items-center dark:bg-[#121826] transition-colors">
+              <p class="popular-title text-[#263FA9] inline-block px-2 rounded-xl kanit-medium dark:text-white dark:bg-[#263FA9] dark:font-light">Popular</p>
+              <p class="popular-cost text-[42px] dark:text-white lg:text-[64px]">$99</p>
+              <p class="popular-period kanit-light text-[#4D5562]hi dark:text-[#E5E7EB] font-light">Per month</p>
+            </div> 
+            <div class="row-details h-[400px] flex flex-col divide-y-[1px] divide-[#4D556233] dark:divide-[#4D556233] text-center dark:bg-[#121826] transition-colors dark:text-white dark:font-extralight">
+              <span>50</span>
+              <span>1 TB</span>
+              <span>Unlimited</span>
+              <span id="tick"></span>
+              <span id="tick"></span>
+              <span id="tick"></span>
+              <span id="tick"></span>
+              <span id="tick"></span>
+            </div>
+            <div class="popular-footer-section text-center text-[#263FA9] dark:bg-[#7C4F1E] h-[60px] flex justify-center items-center dark:text-white">
+                <span class="flex justify-center items-center gap-2 cursor-pointer">Get Started<i class="h-[20px] w-[20px] bg-center bg-no-repeat bg-[url('/resources/down-arrow-1.svg')] dark:bg-[url('/resources/down-arrow.svg')] inline-block"></i></span>
+            </div>
+          </div>
+          <div id="table-enterprise" class="enterprise-table tabel-column rounded-xl overflow-hidden">
+            <div class="enterprise-header-section pt-3 h-[160px] flex flex-col items-center dark:bg-[#121826] transition-colors">
+              <p class="enterprise-title text-[#263FA9] inline-block px-2 rounded-xl kanit-medium dark:text-white dark:bg-[#263FA9] dark:font-light">Enterprise</p>
+              <p class="enterprise-cost text-[42px] dark:text-white lg:text-[64px]">$299</p>
+              <p class="enterprise-period kanit-light text-[#4D5562]hi dark:text-[#E5E7EB] font-light">Per month</p>
+            </div> 
+            <div class="row-details h-[400px] flex flex-col divide-y-[1px] divide-[#4D556233] dark:divide-[#4D556233] text-center dark:bg-[#121826] transition-colors dark:text-white dark:font-extralight">
+              <span>50</span>
+              <span>1 TB</span>
+              <span>Unlimited</span>
+              <span id="tick"></span>
+              <span id="tick"></span>
+              <span id="tick"></span>
+              <span id="tick"></span>
+              <span id="tick"></span>
+            </div>
+            <div class="enterprise-footer-section text-center text-[#263FA9] dark:bg-[#7C4F1E] h-[60px] flex justify-center items-center dark:text-white">
+                <span class="flex justify-center items-center gap-2 cursor-pointer">Get Started<i class="h-[20px] w-[20px] bg-center bg-no-repeat bg-[url('/resources/down-arrow-1.svg')] dark:bg-[url('/resources/down-arrow.svg')] inline-block"></i></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+</body>
+</html>
